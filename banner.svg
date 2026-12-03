@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Hanuma Venkata Vijay Kamal Konduri Engineering Profile">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="50%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="pname" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="pline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#pbg)"/>
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="url(#pname)"/>
+  <g opacity="0.22" stroke="#38bdf8" stroke-width="1.8" fill="none">
+    <path d="M810 60 C870 60, 880 120, 940 120 S1020 75, 1130 75"/>
+    <path d="M810 150 C880 150, 900 185, 975 185 S1050 140, 1140 140"/>
+    <path d="M820 235 C890 235, 930 210, 1010 210 S1080 245, 1145 245"/>
+    <circle cx="940" cy="120" r="6" fill="#38bdf8"/>
+    <circle cx="975" cy="185" r="6" fill="#a78bfa"/>
+    <circle cx="1010" cy="210" r="6" fill="#f472b6"/>
+    <circle cx="1130" cy="75" r="5" fill="#2dd4bf"/>
+  </g>
+  <rect x="52" y="42" width="290" height="30" rx="15" fill="#172554" stroke="#38bdf8" stroke-opacity="0.6"/>
+  <text x="197" y="62" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">DATA &amp; AI PLATFORM ENGINEER</text>
+  <text x="52" y="138" fill="url(#pname)" font-family="Georgia, Cambria, Times New Roman, serif" font-size="44" font-weight="700">Vijay Kamal Konduri</text>
+  <text x="52" y="182" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="20">Enterprise Data Platforms | AWS &amp; Azure | PySpark, Databricks, Snowflake &amp; RAG Systems</text>
+  <line x1="52" y1="208" x2="720" y2="208" stroke="url(#pline)" stroke-width="2"/>
+  <text x="52" y="246" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">Building deterministic pipelines, verifiable data quality, and AI-ready cloud architectures.</text>
+</svg>
